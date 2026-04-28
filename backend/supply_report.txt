@@ -1,0 +1,18 @@
+--- DB Context ---
+URI: siva.ccriw9e.mongodb.net/cristal-coin?appName=siva
+--- System Supply ---
+Current Total Coins (Reserve): 917900
+--- Investment Totals ---
+Total USDT invested: 21500
+Total Coins distributed: NaN
+--- Approved Requests ---
+Count: 9
+ID: 69d4eb7736ed7f61fe270079, Amount: 200, Date: Tue Apr 07 2026 17:03:46 GMT+0530 (India Standard Time), Status: approved
+ID: 69d63c2056eb59c2592a0376, Amount: 100, Date: Wed Apr 08 2026 17:00:38 GMT+0530 (India Standard Time), Status: approved
+ID: 69d64670b215d6ccb70275e0, Amount: 100, Date: Wed Apr 08 2026 17:43:50 GMT+0530 (India Standard Time), Status: approved
+ID: 69d64926b215d6ccb70275e2, Amount: 200, Date: Wed Apr 08 2026 17:55:20 GMT+0530 (India Standard Time), Status: approved
+ID: 69d679e46d3c7fac63958bd4, Amount: 100, Date: Wed Apr 08 2026 21:23:39 GMT+0530 (India Standard Time), Status: approved
+ID: 69d77566d80c66e036ec07a4, Amount: 10000, Date: Thu Apr 09 2026 16:16:56 GMT+0530 (India Standard Time), Status: approved
+ID: 69d7805f9a7345c8a25b9e0c, Amount: 5000, Date: Thu Apr 09 2026 16:16:50 GMT+0530 (India Standard Time), Status: approved
+ID: 69d782bc9a7345c8a25b9e0d, Amount: 5000, Date: Thu Apr 09 2026 16:16:44 GMT+0530 (India Standard Time), Status: approved
+ID: 69d89b6c9860b9c6689e7325, Amount: 200, Date: Fri Apr 10 2026 12:11:27 GMT+0530 (India Standard Time), Status: approved

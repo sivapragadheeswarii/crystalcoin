@@ -1,0 +1,320 @@
+{
+  "timestamp": "2026-04-10T06:19:27.845Z",
+  "body": {
+    "adminUPI": "hhdtjjfhy"
+  },
+  "files": [
+    {
+      "fieldname": "adminQR",
+      "originalname": "R.png",
+      "encoding": "7bit",
+      "mimetype": "image/png",
+      "destination": "./uploads/",
+      "filename": "adminQR-1775801967839.png",
+      "path": "uploads\\adminQR-1775801967839.png",
+      "size": 143575
+    }
+  ],
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "143860",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDNhNmJkMjU0ZWFhODcyNzAyOTZhNiIsImlhdCI6MTc3NTgwMTk1MSwiZXhwIjoxNzc4MzkzOTUxfQ.blnJfPzkeIRk3KlWE_zdW96BeVJ9KWxpW_tXr23wX0U",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "multipart/form-data; boundary=----WebKitFormBoundary5WaoTqfjHT8vWquB",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5174",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5174/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-10T06:39:34.574Z",
+  "body": {
+    "adminUPI": "hhdtjjfhy"
+  },
+  "files": [
+    {
+      "fieldname": "adminQR",
+      "originalname": "qr-code-vector-icon_389832-989.avif",
+      "encoding": "7bit",
+      "mimetype": "image/avif",
+      "destination": "./uploads/",
+      "filename": "adminQR-1775803174572.avif",
+      "path": "uploads\\adminQR-1775803174572.avif",
+      "size": 20374
+    }
+  ],
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "20690",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDNhNmJkMjU0ZWFhODcyNzAyOTZhNiIsImlhdCI6MTc3NTgwMjM5OSwiZXhwIjoxNzc4Mzk0Mzk5fQ.CQuXkUFZfnnX1c-PBgwQS-cFBVsc6QISRbifp_QXjSY",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "multipart/form-data; boundary=----WebKitFormBoundaryXf9XBFh3tmHRebio",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5174",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5174/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:50:40.028Z",
+  "body": {
+    "stakingRewardsEnabled": false
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "31",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:50:48.014Z",
+  "body": {
+    "stakingRewardsEnabled": true
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "30",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:50:50.654Z",
+  "body": {
+    "stakingRewardsEnabled": false
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "31",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:50:52.107Z",
+  "body": {
+    "stakingRewardsEnabled": true
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "30",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:50:57.026Z",
+  "body": {
+    "stakingRewardsEnabled": false
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "31",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-11T07:51:06.037Z",
+  "body": {
+    "stakingRewardsEnabled": true
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "30",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NTg5MzYwMiwiZXhwIjoxNzc4NDg1NjAyfQ.kGIBnA6N7R7eKpdUV-vf8L-NfbXBkLeRr0o9mpxnEFw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-13T05:27:11.262Z",
+  "body": {
+    "adminUPI": "hhdtjjfhy"
+  },
+  "file": {
+    "fieldname": "adminQR",
+    "originalname": "R.png",
+    "encoding": "7bit",
+    "mimetype": "image/png",
+    "destination": "./uploads/",
+    "filename": "adminQR-1776058031257.png",
+    "path": "uploads\\adminQR-1776058031257.png",
+    "size": 143575
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "143860",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGM3YThmNTc2ZTVmYWUwNDhhYzc2OCIsImlhdCI6MTc3NjA1Nzg3NywiZXhwIjoxNzc4NjQ5ODc3fQ.V0EObGj5-essBY5mEyiZ5SvL7ZJFI_i4AKFsRYlHWP0",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "multipart/form-data; boundary=----WebKitFormBoundaryNxmayfL7DwCNvd5i",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-13T07:50:09.804Z",
+  "body": {
+    "stakingRewardsEnabled": false
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "31",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NjA2NDk4NywiZXhwIjoxNzc4NjU2OTg3fQ.RR64_-PC3JLdowx5NEeS6rxM3YlDPi7ZXAWYCSFO0gw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
+{
+  "timestamp": "2026-04-13T07:50:11.441Z",
+  "body": {
+    "stakingRewardsEnabled": true
+  },
+  "headers": {
+    "host": "127.0.0.1:5001",
+    "connection": "keep-alive",
+    "content-length": "30",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDhkZGZmMTJmOTc2YjFkZjVmMzBjZCIsImlhdCI6MTc3NjA2NDk4NywiZXhwIjoxNzc4NjU2OTg3fQ.RR64_-PC3JLdowx5NEeS6rxM3YlDPi7ZXAWYCSFO0gw",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"",
+    "content-type": "application/json",
+    "sec-ch-ua-mobile": "?0",
+    "origin": "http://localhost:5173",
+    "sec-fetch-site": "cross-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    "referer": "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8"
+  }
+}
+---
